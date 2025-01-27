@@ -1,3 +1,5 @@
+---Copyright (c) 2024 ToolKit.All Right Reserver.
+--[syaifulnizamshamsudin@gmail.com]--
 
 <p align="center">
   <img src="res/at-logo.png">
@@ -19,7 +21,7 @@ The GitHub Actions ToolKit provides a set of packages to make creating actions e
 
 ## Packages
 
-:heavy_check_mark: [@actions/core](packages/core)
+:heavy_check_mark: [actions/core](packages/core)
 
 Provides functions for inputs, outputs, results, logging, secrets and variables. Read more [here](packages/core)
 
